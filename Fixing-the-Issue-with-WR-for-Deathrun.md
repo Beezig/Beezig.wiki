@@ -15,6 +15,8 @@ or `C:\Program Files (x86)\Java\jre1.8.0_VERSION\bin\javaw.exe`
 
 If you have a problem with this, [google](http://www.giyf.com/). If nothing helps, you can also ask me at _ItsNiklass#3108_ or _@ItsNiklass_
 
+**Note: If you're using the old launcher or a custom one like MultiMC, you don't need to proceed any further. Just make sure your Java is up-to-date.**
+
 ***
 
 To tell Minecraft to go and use your updated Java version, we have to go into the launcher:
