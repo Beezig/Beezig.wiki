@@ -1,7 +1,7 @@
-If your WR item constantly shows `null`, your Minecraft client likely will not connect to the _speedruncomAPI_ servers to retrieve the data.
+If your WR item constantly shows `null`, your Minecraft client likely will not connect to the _speedrun.com/API_ servers to retrieve the data.
 
 Minecraft comes with a own Java version, in case you don't have one installed. This is `1.8.0 Version 23`
-The problem is, Minecraft is not trusting their servers. Only Java programs with a higher version than `1.8.0 Version 101` trust the _speedruncom_ servers.
+The problem is, Minecraft is not trusting their servers. Only Java programs with a higher version than `1.8.0 Version 101` trust the _speedrun.com_ servers.
 
 ***
 
@@ -28,6 +28,8 @@ _(Images below)_
 **3 - Turn on the custom Java executable.**
 
 **4 - Select your own javaw.exe in your Java directory and click Save**
+
+**5 - WR should now work. Contact me if issues still exists :)**
 
 ***
 
