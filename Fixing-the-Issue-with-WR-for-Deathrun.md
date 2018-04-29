@@ -21,7 +21,7 @@ To tell Minecraft to go and use your updated Java version, we have to go into th
 _(Images below)_
 
 
-**1 - Go into your Lauch options.**
+**1 - Go into your Launch options.**
 
 **2 - Select your active profile you are using Beezig with.**
 
