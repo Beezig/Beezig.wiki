@@ -13,7 +13,7 @@ If not, update Java.
 By default, these are located at `C:\Program Files\Java\jre1.8.0_VERSION\bin\javaw.exe`
 or `C:\Program Files (x86)\Java\jre1.8.0_VERSION\bin\javaw.exe`
 
-If you have a problem with this, [google](giyf.com). If nothing helps, you can also ask me at _ItsNiklass#3108_ or _@ItsNiklass_
+If you have a problem with this, [google](https:\\www.giyf.com). If nothing helps, you can also ask me at _ItsNiklass#3108_ or _@ItsNiklass_
 
 ***
 
