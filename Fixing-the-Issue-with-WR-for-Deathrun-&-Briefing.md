@@ -3,7 +3,7 @@ If you were directed here by the briefing error, look at the steps below :)
 Your Minecraft client likely will not connect to the _speedrun.com/API & Lergin_ servers to retrieve the data.
 
 Minecraft comes with a own Java version, in case you don't have one installed. This is `1.8.0 Version 23`.
-The problem is, Minecraft is not trusting Speedrun.com's servers. Only Java programs with a higher version than `1.8.0 Version 101` trust the _speedrun.com / Lergin_ servers.
+The problem is, Minecraft is not trusting the aforementioned servers. Only Java programs with a higher version than `1.8.0 Version 101` trust the _speedrun.com / Lergin_ servers.
 
 ***
 
