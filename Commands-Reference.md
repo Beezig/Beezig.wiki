@@ -77,3 +77,16 @@ The `all` option will show the time difference for each map you have a PB on, ra
 
 **Exclusive to:** DeathRun, but can be executed anywhere  
 **Aliases:** `/cwr`, `/bestmap`
+
+## /customtest
+> /customtest [option] (message)
+
+Manages the custom test messages for Trouble in Mineville.
+
+**Available options:**
+* `add`: _Adds_ `message` _to the list of custom test messages._
+* `remove`: _Removes_ `message` _from the list of custom test messages._
+* `list`: _Lists your custom test messages._ (`message` is not required.)
+
+**Exclusive to:** Trouble in Mineville, but can be executed anywhere  
+**Aliases:** `/customtest`, `/ctest`
