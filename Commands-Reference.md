@@ -28,3 +28,28 @@ Manages the autovoter.
 **Example:** `/autovote add timv_mineville:_classic`
 
 **Aliases:** `/autovote`, `/avote`
+
+## /beezig
+> /beezig (commands)
+
+Basic command that shows information about your current Beezig version.  
+The `commands` option will return a list of all the registered commands.
+
+**Aliases:** `/beezig`
+
+## /bparty
+> /bparty [option] [param1] (param2)
+
+Asks the current online Beezig users to join your party.
+
+**Available options:**
+* `search`: _Requests a party._
+    * `param1` is the amount of players needed, ex. `1`
+    * `param2` is the reason of the party, ex. `BedWars Duos`
+
+* `accept`: _Accepts a pending Beezig party invite._ 
+    * `param1` is the **exact** name of the requester, ex. `RoccoDev`
+    * `param2` is not required.
+
+**Aliases:** `/bparty`
+
