@@ -68,3 +68,12 @@ Returns `player`'s latency in milliseconds.
 
 **Aliases:** `/checkping`, `/cp`
 
+## /cwr
+> /cwr (player) (all)
+
+Shows your (or `player`'s, if specified) best and worst DeathRun times according to the difference between them and the respective World Records.
+
+The `all` option will show the time difference for each map you have a PB on, rather than just the best/worst ones.
+
+**Exclusive to:** DeathRun, but can be executed anywhere  
+**Aliases:** `/cwr`, `/bestmap`
