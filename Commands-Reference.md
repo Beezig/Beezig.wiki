@@ -53,3 +53,18 @@ Asks the current online Beezig users to join your party.
 
 **Aliases:** `/bparty`
 
+## /blockstats
+> /blockstats list [player]
+
+Returns a list of `player`'s Hide And Seek blockstats.
+
+**Exclusive to:** Hide And Seek, but can be executed anywhere.  
+**Aliases:** `/blockstats`, `/bs`
+
+## /checkping
+> /checkping [player]
+
+Returns `player`'s latency in milliseconds.
+
+**Aliases:** `/checkping`, `/cp`
+
