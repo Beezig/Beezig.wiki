@@ -108,3 +108,5 @@ Shows the kills and deaths records for `player` on the specified `map`.
 Fetches leaderboard data from the API.
 
 Both `start` and `end` are inclusive, so running `/leaderboard 1 10 bed` will return leaderboard data for #1-#10 (included).
+
+**Aliases:** `/leaderboard`, `/lb`, `/leaderboards`
