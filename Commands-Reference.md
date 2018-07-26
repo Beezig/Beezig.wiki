@@ -21,6 +21,9 @@ Manages the autovoter.
 * `add`: _Adds a map to your favorites._ (Note: `mode_map` is _mandatory_)
 * `remove`: _Removes a map from your favorites._ (Note: `mode_map` is _mandatory_)
 * `list`: _Lists your favorite maps for the given mode._ (Note: the correct syntax is `/autovote list mode`)
+* `place`: _Places the given map to a different place._
+    * The correct syntax is `/autovote place mode_map place`.
+    * Ex. `/autovote place bed_food 1` will move Food to 1st place.
 
 `mode_map` is the gamemode's shortcode, an underscore, and the map's name with spaces replaced with underscores.
   _Special characters (colons etc.) must still be added!_
