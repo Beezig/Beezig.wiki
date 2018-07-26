@@ -98,3 +98,10 @@ Shows the kills and deaths records for `player` on the specified `map`.
 
 **Exclusive to:** DeathRun, but can be executed anywhere.  
 **Aliases:** `/drbest`, `/drrec`
+
+## /leaderboard
+> /leaderboard [start] [end] [mode]
+
+Fetches leaderboard data from the API.
+
+Both `start` and `end` are inclusive, so running `/leaderboard 1 10 bed` will return leaderboard data for #1-#10 (included).
