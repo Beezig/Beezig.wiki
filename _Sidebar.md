@@ -13,3 +13,6 @@
     * [/customtest](Commands-Reference#customtest)
     * [/drbest](Commands-Reference#drbest)
     * [/leaderboard](Commands-Reference#leaderboard)
+    * [/leaderboard](Commands-Reference#leaderboard)
+    * [/leaderboard](Commands-Reference#leaderboard)
+    * [/leaderboard](Commands-Reference#leaderboard)
