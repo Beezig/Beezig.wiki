@@ -18,7 +18,8 @@ Adds a note to your Trouble in Mineville notepad.
 
 **Exclusive to:** Trouble in Mineville
 
-**Aliases:** `/addnote`, `/note`
+**Aliases:** `/addnote`, `/note`  
+**See Also:** [/notes](#notes)
   
 ## /autovote
 > /autovote [option] (mode_map)
