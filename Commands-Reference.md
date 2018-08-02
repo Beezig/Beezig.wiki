@@ -162,7 +162,8 @@ Lists all notes you added in your current TIMV game via `/addnote`.
 
 **Exclusive to:** Trouble in Mineville
 
-**Aliases:** `/notes`
+**Aliases:** `/notes`  
+**See Also:** [/addnote](#addnote)
 
 ## /pb
 > /pb [player] (map)
