@@ -1,5 +1,7 @@
 ## Introduction
 
+* [Getting Started](Getting-Started-Guide)
+
 ## Commands Reference
 
 * [Beezig Commands](Commands-Reference)
