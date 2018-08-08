@@ -280,6 +280,14 @@ Allows you to toggle the volume of the internal BP jukebox between 0% and 100%. 
 
 **Aliases:** `/volume`, `/vol`
 
+## /winstreak
+> /winstreak (mode)
+
+Gives you information about your current/best winstreak in `mode`.
+If `mode` is not specified, the current mode will be used.
+
+**Aliases:** `/winstreak`, `/streak`
+
 ## /wr
 > /wr (map)
 
