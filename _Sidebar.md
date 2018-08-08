@@ -29,5 +29,6 @@
     * [/tokens](Commands-Reference#tokens)
     * [/uuid](Commands-Reference#uuid)
     * [/volume](Commands-Reference#volume)
+    * [/winstreak](Commands-Reference#winstreak)
     * [/wr](Commands-Reference#wr)
     * [/zig](Commands-Reference#zig)
