@@ -9,4 +9,7 @@ Welcome to Beezig, the 5zig plugin for Hive. This is a guide to get you started 
 * Frequently Asked Questions
 
 ## How to install 5zig
+**Note: If you've already installed 5zig, skip to [How to install Beezig](#How-to-install-Beezig).**
+
+## How to install Beezig
 
